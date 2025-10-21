@@ -20,21 +20,18 @@ La persistance est assurée par **PostgreSQL**, et Kafka est utilisé pour la pu
 - Java 17 / Maven
 - Postman ou curl pour tester les endpoints REST
 
----
-
 ### Étape 1 : Cloner le projet
-```bash
 git clone <URL_DU_PROJET>
 cd <NOM_DU_PROJET>
 
 ### Étape 2 : Compiler le projet
 mvn clean package -DskipTests
 
-Étape 3 : Construire l’image Docker du microservice
+### Étape 3 : Construire l’image Docker du microservice
 docker build -t garage-service-image .
 
-Étape 4 : Lancer les containers avec Docker Compose
+### Étape 4 : Lancer les containers avec Docker Compose
 docker-compose up -d
 
-Étape 5 : Vérifier que les containers tournent
+### Étape 5 : Vérifier que les containers tournent
 docker ps
